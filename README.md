@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="IQ Aptitude Practice Test: An interactive IQ aptitude practice quiz with 20 questions, instant feedback, and printable worksheet export" width="100%"></p>
+
 <div align="center">
 
 # IQ Aptitude Practice Test
@@ -40,7 +42,9 @@ A self-contained browser app that presents 20 reasoning questions across four IQ
 
 ## Screenshots
 
-_Screenshots coming soon._
+![Difficulty and category picker](docs/screenshots/difficulty.png)
+
+![Pictorial reasoning question with four options](docs/screenshots/question.png)
 
 ## Quick Start
 
@@ -121,14 +125,14 @@ Append a new object to the relevant array — the quiz picks it up automatically
 - **2026-07-20** — Added MIT license for code, reserved rights on question bank content
 - **2026-07-19** — Initial commit: IQ aptitude practice test
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
-
-The question bank content (`src/iq_questions_db.js` — question text, answer options, and explanations) is separately copyrighted and **not** covered by either license above.
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
