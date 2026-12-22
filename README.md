@@ -42,7 +42,9 @@ A self-contained browser app that presents 20 reasoning questions across four IQ
 
 ## Screenshots
 
-_Screenshots coming soon._
+![Difficulty and category picker](docs/screenshots/difficulty.png)
+
+![Pictorial reasoning question with four options](docs/screenshots/question.png)
 
 ## Quick Start
 
